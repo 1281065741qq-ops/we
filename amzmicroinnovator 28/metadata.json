@@ -1,0 +1,5 @@
+{
+  "name": "AmzMicroInnovator",
+  "description": "An AI-powered tool that analyzes Amazon ASIN negative reviews and generates actionable micro-innovation product iteration suggestions.",
+  "requestFramePermissions": []
+}

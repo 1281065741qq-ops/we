@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "AmzMicroInnovator",
+  "version": "1.0.0",
+  "description": "Amazon ASIN Micro-Innovation Analyzer",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Analyze ASIN"
+  },
+  "permissions": [
+    "activeTab"
+  ]
+}
